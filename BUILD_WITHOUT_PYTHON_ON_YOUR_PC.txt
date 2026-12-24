@@ -1,0 +1,22 @@
+BUILD THE WINDOWS EXE WITHOUT INSTALLING PYTHON ON YOUR PC
+
+This project includes a GitHub Actions workflow. Python is installed only on GitHub's cloud Windows build machine, not on your computer.
+
+1. Sign in to GitHub and create a NEW public or private repository.
+2. Upload the CONTENTS of this project folder, including the hidden .github folder.
+   Important: make sure .github/workflows/build-windows.yml is included.
+3. Open the repository's Actions tab.
+4. Select "Build Windows EXE" and click "Run workflow".
+5. Wait for the workflow to finish successfully.
+6. Open the completed workflow run. Under Artifacts, download
+   "InstaHDDownloader-Windows-10-64bit".
+7. Extract the downloaded artifact ZIP. It contains InstaHDDownloader.exe.
+8. Double-click the EXE on your Windows 10 64-bit PC.
+
+The cloud build uses Python internally, but you do NOT install Python on your PC.
+
+Security / limitations:
+- Only use downloads for content you own or are authorized to save.
+- The app cannot bypass private-account permissions or Instagram access controls.
+- Instagram may change its website and break downloading.
+- Windows SmartScreen may warn about an unsigned app built from source.
